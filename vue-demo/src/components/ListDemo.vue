@@ -5,6 +5,7 @@
         <p>{{ item.title }}</p>
         <img v-bind:src="item.avator" alt="" />
     </div>
+    <div></div>
 </template>
 
 <script>
